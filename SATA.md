@@ -1,4 +1,3 @@
-# SATA
 ## Definition
 SATA - Serial Advanced Technology Attachedment
 Interface used to connect storage devices to a motherboard
